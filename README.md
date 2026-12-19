@@ -1,5 +1,7 @@
 # Ollav MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ollav-app-ollav-mcp-eb99cbef/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ollav-app-ollav-mcp-eb99cbef)
+
 Ollav is where humans and AI agents review HTML together. Your agent shares a prototype as a live link, your team pins comments to the exact element they mean, and the agent reads those comments, fixes the page and publishes the next version at the same URL.
 
 This repo holds Ollav's Claude Code plugin and MCP setup. The server itself is hosted: there is nothing to run.
